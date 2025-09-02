@@ -1,0 +1,104 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background: #aaaaaa;
+    color: #eee;
+    padding: 0 10%;
+  }
+  
+  /* Header */
+  header {
+    background: #222;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  header h1 {
+    font-size: 24px;
+    color: #fff;
+  }
+  
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+  }
+  
+  nav a {
+    color: #eee;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+  
+  nav a:hover {
+    color: #00bfff;
+  }
+  
+  /* Seções */
+  section {
+    margin: 50px 0;
+  }
+  
+  h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #00bfff;
+  }
+  
+  p, li {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+  
+  /* Projetos */
+  .projeto {
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+  }
+  
+  .projeto a {
+    color: #00bfff;
+    text-decoration: none;
+  }
+  
+  .projeto a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Rodapé */
+  footer {
+    text-align: center;
+    padding: 20px;
+    background: #222;
+    margin-top: 40px;
+  }
+  .minha-foto {
+    width: 80px;          /* tamanho da foto */
+    height: 80px;
+    border-radius: 50%;   /* deixa redonda */
+    object-fit: cover;    /* evita distorcer */
+    margin-right: 15px;   /* espaço do texto */
+    border: 2px solid #00bfff; /* opcional: borda azul */
+  }
+  
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  header img {
+    margin-right: 20px;
+  }
+  
